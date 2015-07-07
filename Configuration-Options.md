@@ -1,5 +1,3 @@
-#Configuration Options
-
 ### Endowment, Price and Probability Options
 
 - **Ex**: Number
